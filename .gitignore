@@ -1,0 +1,95 @@
+# OS
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Editor
+.vscode/
+.idea/
+*.iml
+
+# Claude / Playwright
+.claude/
+.playwright-mcp/
+.claude.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+
+# Node
+node_modules/
+npm-debug.log
+yarn-debug.log
+yarn-error.log
+.npm/
+
+# ====== 用户指定：不提交 ======
+# 客户机密：原始材料、项目档案
+projects/
+briefs/
+# ====== 客户指定不提交 END ======
+
+# 上游参考仓库（只读，不应作为本项目一部分）
+ai-video-generator-claude-main/
+
+# 根目录临时截图
+/home-page-state.png
+/gpt-image2-page.png
+/_docx_extract.xml
+
+# 客户原始材料（pptx/docx/mp4 在根目录）
+/*.pptx
+/晶新AI*
+/Weixin Videos*
+
+# 客户交付物（敏感/含客户 logo + 报价）
+outputs/
+
+# 大文件 / 二进制（避免膨胀 repo）
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.wav
+*.mp3
+*.opus
+*.flac
+*.pptx
+*.docx
+*.xlsx
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp
+*.heic
+
+# 临时文件
+*.log
+*.tmp
+*.bak
+.cache/
+.tmp/
+preview/
+preview2/
+
+# Secrets（防止误提交密钥）
+.env
+.env.local
+*_tok
+*token*
+admin_*
+secret-*
+
+# 本地工具
+gen-quote-pdf.py
+quote-print.html
+quote-pdf-style.css
